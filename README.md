@@ -1,3 +1,30 @@
+# Fern 🌿
+
+### Forecasting with geometry. Stress-tested on dynamics.
+
+**Single-author ICML 2026 research** by Qilin Wang · [Explore the interactive site ↗](https://fern-forecasting.netlify.app/) · [Read the paper ↗](https://proceedings.mlr.press/v306/wang26ax.html)
+
+<a href="https://fern-forecasting.netlify.app/">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/QilinWang/QilinWang/main/assets/fern-lorenz-still.png">
+  <img alt="Lorenz-63 illustration: evolving points and a local Jacobian ellipsoid; not a Fern forecast" src="https://raw.githubusercontent.com/QilinWang/QilinWang/main/assets/fern-lorenz.gif" width="820">
+</picture>
+</a>
+
+*The animation illustrates Lorenz dynamics and local system geometry; it is not a Fern forecast.*
+
+🌀 **Geometric forecasting:** learn a map that stretches and rotates a Gaussian source into future patches.
+
+⚡ **Controlled challenges:** study forecasting across chaotic systems, shocks, regime changes and data artifacts.
+
+🧪 **Explore the tools:** [SERIE data generation](https://github.com/QilinWang/serie) · [SERIE interactive demo](https://qilinwang.github.io/serie/) · [Fern engineering archive](https://github.com/QilinWang/fern-retired).
+
+📄 **Beyond the ICML point-forecasting paper:** [Noise Titration preprint](https://arxiv.org/abs/2603.22219) explores a probabilistic Fern variant.
+
+This repository is the **ICML paper artifact**, not the website source. Its original artifact and reproducibility notes follow.
+
+---
+
 This repository is the ICML 2026 artifact for Ellipsoidal Time Series Forecasting.
 
 Qilin Wang. Ellipsoidal Time Series Forecasting. ICML 2026.
